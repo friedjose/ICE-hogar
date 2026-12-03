@@ -1,0 +1,22 @@
+|--- c_intereses_mora <= 3555.12
+|   |--- payment_value <= 74690.79
+|   |   |--- c_reactiva_exceso <= 4911.98
+|   |   |   |--- class: 0
+|   |   |--- c_reactiva_exceso >  4911.98
+|   |   |   |--- class: 1
+|   |--- payment_value >  74690.79
+|   |   |--- n_tardias_prev <= 7.50
+|   |   |   |--- class: 0
+|   |   |--- n_tardias_prev >  7.50
+|   |   |   |--- class: 1
+|--- c_intereses_mora >  3555.12
+|   |--- c_reactiva_exceso <= 18373.28
+|   |   |--- var_valor_prev <= -0.02
+|   |   |   |--- class: 0
+|   |   |--- var_valor_prev >  -0.02
+|   |   |   |--- class: 1
+|   |--- c_reactiva_exceso >  18373.28
+|   |   |--- atraso_max_prev <= 28.50
+|   |   |   |--- class: 1
+|   |   |--- atraso_max_prev >  28.50
+|   |   |   |--- class: 1

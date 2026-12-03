@@ -1,0 +1,37 @@
+# Datos confidenciales
+/datos-reto/
+datos-reto.zip
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+# Cache del ETL
+/salidas/cache/
+
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Temporales y sistema
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
